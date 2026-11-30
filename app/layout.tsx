@@ -12,6 +12,9 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   openGraph: { siteName: SITE.name, type: "website", locale: "en_US", title: SITE.name, description: SITE.description, url: SITE.url },
   twitter: { card: "summary_large_image" },
+  other: {
+    "google-site-verification": "94-7NLWONt3stPIz3okx0-4bhLpvg2DRxL3ViHU0aBY",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
